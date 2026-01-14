@@ -1,0 +1,13 @@
+# Ignore local configs
+.env
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# PHP vendor (if added later)
+vendor/
