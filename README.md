@@ -44,7 +44,7 @@ It replaces manual paperwork with a secure, role-based system for students and w
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 ``` 
 OutPass_Management_System/
 │
@@ -74,9 +74,9 @@ Main tables used:
 - `notifications`
 - `user_profiles`
 
-✔ Uses prepared statements for all queries  
-✔ Protects against SQL Injection  
-✔ Relational and normalized schema
+ Uses prepared statements for all queries  
+ Protects against SQL Injection  
+ Relational and normalized schema
 
 ---
 
