@@ -45,7 +45,7 @@ It replaces manual paperwork with a secure, role-based system for students and w
 ---
 
 ## 📂 Project Structure
-
+``` 
 OutPass_Management_System/
 │
 ├── homepage.php
@@ -61,8 +61,7 @@ OutPass_Management_System/
 │
 ├── db_connect.php
 ├── README.md
-
-
+``` 
 ---
 
 ##  Database Design
