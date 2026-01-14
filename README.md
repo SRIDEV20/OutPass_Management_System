@@ -1,13 +1,13 @@
-# 🏫 OutPass Management System
+#  OutPass Management System
 
 The **OutPass Management System** is a full-stack web application built using **PHP and MySQL** to digitize and automate the hostel outpass approval process.  
 It replaces manual paperwork with a secure, role-based system for students and wardens, featuring dashboards, approvals, login tracking, and QR-based gate passes.
 
 ---
 
-## 🚀 Key Features
+##  Key Features
 
-### 👨‍🎓 Student Features
+###  Student Features
 - Secure login and signup system
 - Student profile management
 - Apply for **Day Pass** or **Home Pass**
@@ -16,7 +16,7 @@ It replaces manual paperwork with a secure, role-based system for students and w
 - Download **approved outpass as a PDF with QR code**
 - Overdue request tracking
 
-### 🛡️ Warden Features
+###  Warden Features
 - Secure warden-only dashboard
 - View all student outpass requests
 - Approve or reject requests
@@ -25,14 +25,14 @@ It replaces manual paperwork with a secure, role-based system for students and w
 - View top travel destinations analytics
 - Access student login history
 
-### 📋 Admin / Logs
+###  Admin / Logs
 - Track student login activity
 - Delete student records when required
 - Session-based access control
 
 ---
 
-## 🧱 Tech Stack
+##  Tech Stack
 
 | Layer        | Technology |
 |-------------|------------|
@@ -44,7 +44,7 @@ It replaces manual paperwork with a secure, role-based system for students and w
 
 ---
 
-## 🗂️ Project Structure
+## 📂 Project Structure
 
 OutPass_Management_System/
 │
@@ -62,24 +62,10 @@ OutPass_Management_System/
 ├── db_connect.php
 ├── README.md
 
----
-
-## 🔐 Authentication & Roles
-
-- **Student**
-  - Apply for outpass
-  - View request status and history
-  - Download approved outpasses
-
-- **Warden**
-  - Approve or reject outpass requests
-  - View analytics and student login logs
-
-All role-based access is enforced using **PHP sessions**.
 
 ---
 
-## 🧾 Database Design
+##  Database Design
 
 Main tables used:
 - `users`
@@ -95,7 +81,7 @@ Main tables used:
 
 ---
 
-## 📄 QR-Based Outpass System
+##  QR-Based Outpass System
 
 - Each outpass request generates a **unique QR code**
 - Approved requests can be downloaded as a **PDF**
@@ -104,7 +90,7 @@ Main tables used:
 
 ---
 
-## 🛠️ Installation & Setup
+##  Installation & Setup
 
 1. Clone the repository
    ```bash
